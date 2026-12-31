@@ -1,10 +1,65 @@
-import axios from "axios";
+export const getCategories = () => [
+  { id: 'all', name: 'All Items', icon: '🌟' },
+  { id: 'room_service', name: 'Room Service', icon: '🛎️', type: 'room' },
+  { id: 'bar', name: 'VIP Bar & Drinks', icon: '🍹', type: 'bar' },
+  { id: 'restaurant', name: 'Restaurant Dining', icon: '🍽️', type: 'restaurant' },
+  { id: 'traditional', name: 'Traditional Dishes', icon: '🍲', type: 'restaurant' },
+  { id: 'breakfast', name: 'Breakfast', icon: '🍳', type: 'restaurant' },
+];
 
-const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
-});
-
-export async function getMenuItems() {
-  const response = await api.get("/menu");
-  return response.data;
-}
+export const getMenuItems = () => [
+  {
+    id: 1,
+    section: 'room_service',
+    name: 'Midnight Club Sandwich & Fries',
+    description: 'Triple-decker toasted bread with grilled chicken, bacon, lettuce, tomato, mayo, and crispy French fries.',
+    price: 320,
+    image: '/images/breakfast.png',
+    badge: '24/7 Room Service',
+  },
+  {
+    id: 2,
+    section: 'room_service',
+    name: 'Late Night Continental Fruit Platter',
+    description: 'Assorted seasonal fresh tropical fruits served with honey and mint dip.',
+    price: 210,
+    image: '/images/dessert.jpg',
+    badge: 'Room Fresh',
+  },
+  {
+    id: 3,
+    section: 'bar',
+    name: 'Debredamo Signature Cocktail',
+    description: 'A refreshing blend of premium local spirits, fresh lime, mint leaves, and passion fruit nectar.',
+    price: 250,
+    image: '/images/drinks.jpg',
+    badge: 'Bar Special',
+  },
+  {
+    id: 4,
+    section: 'bar',
+    name: 'Fresh Avocado & Mango Smoothie',
+    description: 'Layered fresh local avocado and sweet mango juice topped with crushed pistachios.',
+    price: 120,
+    image: '/images/coffee.jpg',
+    badge: 'Refreshing',
+  },
+  {
+    id: 5,
+    section: 'restaurant',
+    name: 'Debredamo Special Doro Wat',
+    description: 'Slow-cooked traditional spiced chicken stew served with hard-boiled eggs, clarified butter, and injera.',
+    price: 450,
+    image: '/images/dinner.jpg',
+    badge: "Chef's Choice",
+  },
+  {
+    id: 6,
+    section: 'restaurant',
+    name: 'Tibs Firfir Special',
+    description: 'Tender cubed beef sautéed with onions, garlic, rosemary, and berbere sauce tossed with shredded injera.',
+    price: 380,
+    image: '/images/lunch.png',
+    badge: 'Popular',
+  },
+];

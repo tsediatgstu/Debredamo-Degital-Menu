@@ -1,23 +1,16 @@
 {
-  "name": "server",
+  "name": "debredamo-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon src/server.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
   "dependencies": {
     "cors": "^2.8.6",
-    "dotenv": "^18.0.9",
-    "express": "^5.3.0",
-    "mongoose": "^9.11.4"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongoose": "^9.13.4",
+    "pg": "^8.23.1"
   }
 }

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Print styling for AdminQRGenerator */
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+}
